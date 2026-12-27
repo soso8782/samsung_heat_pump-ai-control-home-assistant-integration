@@ -21,6 +21,8 @@ v Nastaveniach → „Jazyk upozornení a agenta“.
 
 *English documentation: [README.md](README.md).*
 
+Od aplikácie 4.2.0 sa voliteľné priradené merania zón NASA zobrazia ako entity na čítanie.
+
 ## Profily vykurovania vo verzii 2.4.0
 
 Od [servera 4.0.0](https://github.com/soso8782/samsung_heat_pump-ai-control/blob/main/docs/HOME.sk.md) pribudne päť snímačov na čítanie. Ukazujú typ kúrenia, počet priradených zón, počet zón s podlahovkou, počet zón s radiátormi a nastavený režim nočného útlmu. Kombinovaná zóna sa do celkového počtu započíta raz. Režim označuje nastavenie programu, nie jeho okamžitú aktivitu.

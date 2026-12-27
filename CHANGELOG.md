@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.5.0
+
+Adds optional read-only NASA zone measurements from server 4.2.0. Configured zone temperature readings appear in °C. Unavailable readings retain diagnostics such as age and status. Older servers continue to expose their existing entities.
+
+Pridáva voliteľné merania zón NASA zo servera 4.2.0. Dostupnosť údajov závisí od meraní sprístupnených existujúcim mostom.
+
 ## 2.4.0
 
 - Discover heating type, mapped zone counts and night schedule mode from the optional home summary in server 4.0.0.

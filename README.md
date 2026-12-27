@@ -21,6 +21,8 @@ in Slovak and English: the web UI is switched with the SK/EN switch, and the lan
 
 *Slovak documentation: [README.sk.md](README.sk.md).*
 
+With app 4.2.0 or later, optional NASA readings mapped in the app appear as read-only entities. [Zone mapping guide](https://github.com/soso8782/samsung_heat_pump-ai-control/blob/main/docs/COMPATIBILITY.md#optional-zone-readings).
+
 ## Heating profiles in 2.4.0
 
 With [server 4.0.0](https://github.com/soso8782/samsung_heat_pump-ai-control/blob/main/docs/HOME.md) or later, Home Assistant discovers five additional read-only sensors. They show heating system type, total mapped zones, zones with underfloor heating, zones with radiators and the configured night schedule mode. A mixed zone counts once in the total and in both emitter groups. Zero means no matching zones have been mapped. The schedule mode describes configuration, not whether setback is active right now.

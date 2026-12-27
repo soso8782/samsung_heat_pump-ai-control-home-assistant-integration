@@ -37,6 +37,22 @@ def state():
 
 
 class Hodnoty(unittest.TestCase):
+    def test_optional_zone_telemetry_only_valid_and_fresh_value(self):
+        data = {"zone_telemetry": [
+            {"key": "message:0x42d8", "message": "NASA message 0x42D8", "entity": "sensor.zone_a",
+             "status": "fresh", "age_s": 3, "value": 20.25, "unit": "°C"},
+            {"key": "message:0x42d9", "message": "NASA message 0x42D9", "entity": "sensor.zone_b",
+             "status": "stale", "age_s": 600, "value": 22.0},
+            {"key": "message:0x42d7", "entity": None, "status": "unmapped", "value": 8},
+        ]}
+        rows = model.zone_telemetry(data)
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0]["value"], 20.25)
+        self.assertEqual(rows[0]["unit"], "°C")
+        self.assertIsNone(rows[1]["value"])
+        self.assertEqual(rows[1]["status"], "stale")
+        self.assertEqual(model.zone_telemetry({}), [])
+
     def test_senzory(self):
         s = state()
         v = {k: fn(s) for k, fn in model.SENSORS.items()}
