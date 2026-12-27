@@ -21,6 +21,12 @@ in Slovak and English: the web UI is switched with the SK/EN switch, and the lan
 
 *Slovak documentation: [README.sk.md](README.sk.md).*
 
+## Heating profiles in 2.4.0
+
+With [server 4.0.0](https://github.com/soso8782/samsung_heat_pump-ai-control/blob/main/docs/HOME.md) or later, Home Assistant discovers five additional read-only sensors. They show heating system type, total mapped zones, zones with underfloor heating, zones with radiators and the configured night schedule mode. A mixed zone counts once in the total and in both emitter groups. Zero means no matching zones have been mapped. The schedule mode describes configuration, not whether setback is active right now.
+
+Earlier servers keep their existing entities. The optional profile summary contains no HA sensor IDs or room targets. After upgrading, reload the integration and check the device page. No Modbus adapter is required for this integration. It talks to the application's local HTTP API.
+
 ## Requirements
 
 - a running **Samsung Heat Pump AI Control app, version 2.3.0 or newer** (the `/api/ha/v1` interface),

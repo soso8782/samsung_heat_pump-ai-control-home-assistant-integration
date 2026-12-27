@@ -210,5 +210,22 @@ class Subory(unittest.TestCase):
         self.assertEqual(set(t["select"]["agent_mode"]["state"]), set(model.MODES))
 
 
+class HomeProfile(unittest.TestCase):
+    def test_optional_home_fields_and_compatibility(self):
+        d = state()
+        self.assertIsNone(model.SENSORS["home_heating_type"](d))
+        d["home"] = {"heating_type":"mixed", "zone_count":5, "floor_zone_count":3,
+                     "radiator_zone_count":2, "night_schedule":"advise"}
+        self.assertEqual(model.SENSORS["home_heating_type"](d), "mixed")
+        self.assertEqual(model.SENSORS["home_zone_count"](d), 5)
+        self.assertEqual(model.SENSORS["home_floor_zone_count"](d), 3)
+        self.assertEqual(model.SENSORS["home_radiator_zone_count"](d), 2)
+        self.assertEqual(model.SENSORS["home_night_schedule"](d), "advise")
+        d["home"]["heating_type"] = "invalid"
+        d["home"]["night_schedule"] = "invalid"
+        self.assertIsNone(model.SENSORS["home_heating_type"](d))
+        self.assertIsNone(model.SENSORS["home_night_schedule"](d))
+
+
 if __name__ == "__main__":
     unittest.main()
