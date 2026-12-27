@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.7.1
+
+- Fix the sidebar WebSocket handlers so Home Assistant can load data and execute commands for administrators.
+
 ## 2.7.0
 
 - Add an admin sidebar panel with room readings, a water temperature chart, night schedule and controls.
