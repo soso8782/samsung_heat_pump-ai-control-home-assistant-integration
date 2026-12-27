@@ -58,6 +58,12 @@ ID entít sa zmenia; uprav automatizácie a dashboardy, ktoré ich používajú.
 4. Interval obnovy (15 – 300 s) zmeníš cez **Konfigurovať** pri integrácii.
    Keď kľúč zrušíš alebo vymeníš, Home Assistant ponúkne opätovné prihlásenie.
 
+## Samsung Heating v hlavnom menu
+
+Po inštalácii verzie 2.7.0 a reštarte Home Assistanta uvidia správcovia položku **Samsung Heating** v ľavom menu. Panel využíva existujúce pripojenie integrácie a ukazuje prehľad izieb, graf vody, nočný útlm a ovládanie kúrenia. Graf a aktuálny stav útlmu vyžadujú server kúrenia 4.3.0 alebo novší.
+
+Pokročilé nastavenia a podrobné analýzy otvoríš cez tlačidlo **Otvoriť celú aplikáciu kúrenia**.
+
 ## Menu nastavení kúrenia
 
 Otvor **Nastavenia → Zariadenia a služby → Samsung Heat Pump AI Control → Konfigurovať**. Menu obsahuje nočný útlm, nastavenia Preč z domu, režim agenta, cieľ referenčnej izby a interval obnovy. Od servera **4.2.2** zobrazí aktuálny rozvrh, ciele hlavíc a časy zvlášť pre pracovné dni a víkend. Uloženie upraví nastavenia aplikácie kúrenia. Na inštalačný profil a administráciu vedie odkaz do webu.

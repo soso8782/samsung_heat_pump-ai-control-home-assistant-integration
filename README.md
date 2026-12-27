@@ -58,6 +58,12 @@ Entity IDs change; update automations and dashboards that use them.
 4. You can change the refresh interval (15 – 300 s) with **Configure** on the integration.
    When you revoke or replace the key, Home Assistant offers to re-authenticate.
 
+## Samsung Heating sidebar
+
+After installing version 2.7.0 and restarting Home Assistant, administrators see **Samsung Heating** in the sidebar. The panel uses the existing integration entry and provides an overview, room readings, a water temperature chart, night schedule and heating controls. The 24-hour chart and current night phase need heating server 4.3.0 or later.
+
+Use **Open full heating app** for installation profiles, detailed analytics, sensors, user administration and other advanced settings.
+
 ## Heating settings menu
 
 Open **Settings → Devices & services → Samsung Heat Pump AI Control → Configure**. The menu groups the night schedule, Away settings, agent mode, reference-room target and integration refresh interval. With server **4.2.2** or later, the night schedule shows the stored mode, radiator targets, weekday and weekend times and room setback. Changes are saved to the heating app. The menu links to the web app for installation profiles and administration.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.7.0
+
+- Add an admin sidebar panel with room readings, a water temperature chart, night schedule and controls.
+
 ## 2.6.0
 
 - Add a Configure menu for the night schedule, Away mode, agent mode, room target and polling interval. The schedule forms require heating server 4.2.2 or newer.
