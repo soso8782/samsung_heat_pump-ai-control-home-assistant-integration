@@ -58,6 +58,10 @@ ID entít sa zmenia; uprav automatizácie a dashboardy, ktoré ich používajú.
 4. Interval obnovy (15 – 300 s) zmeníš cez **Konfigurovať** pri integrácii.
    Keď kľúč zrušíš alebo vymeníš, Home Assistant ponúkne opätovné prihlásenie.
 
+## Menu nastavení kúrenia
+
+Otvor **Nastavenia → Zariadenia a služby → Samsung Heat Pump AI Control → Konfigurovať**. Menu obsahuje nočný útlm, nastavenia Preč z domu, režim agenta, cieľ referenčnej izby a interval obnovy. Od servera **4.2.2** zobrazí aktuálny rozvrh, ciele hlavíc a časy zvlášť pre pracovné dni a víkend. Uloženie upraví nastavenia aplikácie kúrenia. Na inštalačný profil a administráciu vedie odkaz do webu.
+
 ## Entity
 
 Zariadenie „Samsung Heat Pump AI Control“ (výrobca Samsung).

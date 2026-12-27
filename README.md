@@ -58,6 +58,10 @@ Entity IDs change; update automations and dashboards that use them.
 4. You can change the refresh interval (15 – 300 s) with **Configure** on the integration.
    When you revoke or replace the key, Home Assistant offers to re-authenticate.
 
+## Heating settings menu
+
+Open **Settings → Devices & services → Samsung Heat Pump AI Control → Configure**. The menu groups the night schedule, Away settings, agent mode, reference-room target and integration refresh interval. With server **4.2.2** or later, the night schedule shows the stored mode, radiator targets, weekday and weekend times and room setback. Changes are saved to the heating app. The menu links to the web app for installation profiles and administration.
+
 ## Entities
 
 Device "Samsung Heat Pump AI Control" (manufacturer Samsung).
