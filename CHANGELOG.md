@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.8.1
+
+- Draw a two-fan Samsung outdoor unit in the heating circuit. Both fans animate when the compressor is running.
+
 ## 2.8.0
 
 - Redesign the Samsung Heating sidebar with an animated circuit, interactive measurement charts, room cards and connected-device diagnostics.
