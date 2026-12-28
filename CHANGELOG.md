@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.12.0
+
+- Add a Vacation page with duration, return time, room target and optional hot water boost controls. Home Assistant buttons can start or end the saved plan from CarPlay. Requires heating server 4.4.0.
+
 ## 2.11.0
 
 - Choose the preferred thermometer directly on a room card. This option requires heating server 4.3.12.

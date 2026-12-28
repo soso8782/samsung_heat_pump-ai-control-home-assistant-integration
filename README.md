@@ -72,6 +72,12 @@ In Home Assistant, open **Samsung Heating → Devices**. In the Heating web app,
 
 Device assignment requires Heating server **4.3.7** or later. When a thermometer changes the telemetry mapping, use **Apply thermometer changes** to restart the Heating services. A reference room's heat pump control source remains an explicit setting in the home profile.
 
+## Vacation and CarPlay
+
+Open **Samsung Heating → Vacation** to enter days away, local return time, the reference room target, and optional hot water boost settings. Preview the estimated recovery, save the plan and start it. The heating server keeps the plan and attempts to restore the previous room target before your return. The app can pause its scheduled hot water boost while away. The unit retains normal hot water and protective cycles. A pre-return boost needs recent tank readings, enough history for a rate estimate, and the same checks as a manual boost.
+
+On your iPhone, add the **Start Vacation** and **End Vacation** buttons to **Home Assistant → Companion app → CarPlay → Quick access**. The buttons use the saved plan. Edit and preview the plan in the Home Assistant app. Requires Heating server **4.4.0**. [CarPlay controls](https://companion.home-assistant.io/docs/carplay/#what-you-can-control)
+
 ## Heating settings menu
 
 Open **Settings → Devices & services → Samsung Heat Pump AI Control → Configure**. The menu groups the night schedule, Away settings, agent mode, reference-room target and integration refresh interval. With server **4.2.2** or later, the night schedule shows the stored mode, radiator targets, weekday and weekend times and room setback. Changes are saved to the heating app. The menu links to the web app for installation profiles and administration.

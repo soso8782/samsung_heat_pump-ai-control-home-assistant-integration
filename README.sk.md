@@ -35,6 +35,12 @@ V Home Assistante otvor **Samsung kúrenie → Zariadenia** alebo v aplikácii K
 
 Priraďovanie vyžaduje server Kúrenia **4.3.7** alebo novší. Ak sa po výbere teplomera zmení mapovanie histórie, použi **Použiť zmenu teplomerov** na reštart služieb Kúrenia. Zdroj teploty pre samotnú reguláciu referenčnej izby sa nastavuje v profile domu.
 
+## Preč z domu a CarPlay
+
+V **Samsung kúrenie → Preč z domu** nastav počet dní, čas návratu, cieľ riadiacej izby aj prípadné prihriatie TÚV. Odhad si pozri pred uložením. Server podľa plánu obnoví bežný cieľ pred návratom. Pozastaviť sa dá plánované prihriatie TÚV z aplikácie. Bežný ohrev a ochranné cykly naďalej riadi zariadenie.
+
+Do **CarPlay → Rýchly prístup** si pridaj tlačidlá **Spustiť pobyt** a **Ukončiť pobyt** z Home Assistanta. Tlačidlá používajú uložený plán. Nastavenia a odhady sa upravujú v Home Assistante. Vyžaduje server Kúrenia **4.4.0**.
+
 ## Samsung kúrenie v bočnom menu
 
 Po inštalácii integrácie a reštarte Home Assistanta sa správcom zobrazí položka **Samsung Heating**. Animovaná schéma ukazuje chod čerpadla a ohrev TÚV. Ťuknutím na izbu alebo meranie otvoríš graf. Posuvníkom vyberieš čas merania. Nočný útlm, režim Preč z domu a ovládanie majú vlastné karty.
