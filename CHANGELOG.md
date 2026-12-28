@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.11.0
+
+- Choose the preferred thermometer directly on a room card. This option requires heating server 4.3.12.
+
 ## 2.10.0
 
 - Show a card for every room and edit its thermometers, valves and window contacts inline. Replacing devices requires heating server 4.3.9.
