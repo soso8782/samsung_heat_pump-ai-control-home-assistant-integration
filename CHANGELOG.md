@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.9.1
+
+- Automatically refresh assignments saved in the Heating web app. Uses heating server 4.3.8.
+
 ## 2.9.0
 
 - Add a Devices tab to assign Home Assistant thermometers, radiator valves and window contacts to rooms.
