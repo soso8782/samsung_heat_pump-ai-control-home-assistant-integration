@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.7.2
+
+- Show measured room temperature, reported radiator target, available valve opening and pending daytime restore in the sidebar.
+
 ## 2.7.1
 
 - Fix the sidebar WebSocket handlers so Home Assistant can load data and execute commands for administrators.
