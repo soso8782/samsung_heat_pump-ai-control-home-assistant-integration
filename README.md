@@ -60,7 +60,9 @@ Entity IDs change; update automations and dashboards that use them.
 
 ## Samsung Heating sidebar
 
-After installing version 2.7.0 and restarting Home Assistant, administrators see **Samsung Heating** in the sidebar. The panel uses the existing integration entry and provides an overview, room readings, a water temperature chart, night schedule and heating controls. The 24-hour chart and current night phase need heating server 4.3.0 or later.
+After installing the integration and restarting Home Assistant, administrators see **Samsung Heating** in the sidebar. The dashboard shows an animated heating circuit that follows compressor and hot water state. Select a room or a measurement to open its chart, then select a period and move the time slider to inspect individual readings. The night schedule, Away mode and heating controls are available on separate tabs.
+
+The expanded history and seven-day view require heating server **4.3.6** or later.
 
 Use **Open full heating app** for installation profiles, detailed analytics, sensors, user administration and other advanced settings.
 

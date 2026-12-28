@@ -29,6 +29,12 @@ Od [servera 4.0.0](https://github.com/soso8782/samsung_heat_pump-ai-control/blob
 
 Staršie servery si zachovajú pôvodné entity. Po aktualizácii znovu načítaj integráciu a skontroluj zariadenie. Integrácia používa lokálne HTTP API aplikácie.
 
+## Samsung kúrenie v bočnom menu
+
+Po inštalácii integrácie a reštarte Home Assistanta sa správcom zobrazí položka **Samsung Heating**. Animovaná schéma ukazuje chod čerpadla a ohrev TÚV. Ťuknutím na izbu alebo meranie otvoríš graf. Posuvníkom vyberieš čas merania. Nočný útlm, režim Preč z domu a ovládanie majú vlastné karty.
+
+Rozšírená história a sedemdňový graf vyžadujú server kúrenia **4.3.6** alebo novší.
+
 ## Požiadavky
 
 - bežiaca aplikácia **Samsung Heat Pump AI Control verzie 2.3.0 alebo novšej** (rozhranie `/api/ha/v1`),

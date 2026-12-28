@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.8.0
+
+- Redesign the Samsung Heating sidebar with an animated circuit, interactive measurement charts, room cards and connected-device diagnostics.
+- Show 24-hour and seven-day history with a time cursor on heating server 4.3.6 or newer.
+- Keep night schedule, Away mode, agent and hot water controls in the sidebar.
+
 ## 2.7.2
 
 - Show measured room temperature, reported radiator target, available valve opening and pending daytime restore in the sidebar.
