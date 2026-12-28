@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.10.0
+
+- Show a card for every room and edit its thermometers, valves and window contacts inline. Replacing devices requires heating server 4.3.9.
+
 ## 2.9.1
 
 - Automatically refresh assignments saved in the Heating web app. Uses heating server 4.3.8.
