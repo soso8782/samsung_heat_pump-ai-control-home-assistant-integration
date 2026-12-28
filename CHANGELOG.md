@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.9.0
+
+- Add a Devices tab to assign Home Assistant thermometers, radiator valves and window contacts to rooms.
+- Requires heating server 4.3.7 or later for device assignment.
+
 ## 2.8.1
 
 - Draw a two-fan Samsung outdoor unit in the heating circuit. Both fans animate when the compressor is running.

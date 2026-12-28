@@ -66,6 +66,12 @@ The expanded history and seven-day view require heating server **4.3.6** or late
 
 Use **Open full heating app** for installation profiles, detailed analytics, sensors, user administration and other advanced settings.
 
+## Assign sensors without YAML
+
+In Home Assistant, open **Samsung Heating → Devices**. In the Heating web app, open **Sensors**. Load the Home Assistant devices, choose a room and device type, select the device and click **Assign**. The app discovers thermometers, valves or thermostats that expose a heating setpoint, and window or door contacts. Assigning a window enables its existing monitoring rules. Assigning a valve leaves the night schedule setting as configured.
+
+Device assignment requires Heating server **4.3.7** or later. When a thermometer changes the telemetry mapping, use **Apply thermometer changes** to restart the Heating services. A reference room's heat pump control source remains an explicit setting in the home profile.
+
 ## Heating settings menu
 
 Open **Settings → Devices & services → Samsung Heat Pump AI Control → Configure**. The menu groups the night schedule, Away settings, agent mode, reference-room target and integration refresh interval. With server **4.2.2** or later, the night schedule shows the stored mode, radiator targets, weekday and weekend times and room setback. Changes are saved to the heating app. The menu links to the web app for installation profiles and administration.

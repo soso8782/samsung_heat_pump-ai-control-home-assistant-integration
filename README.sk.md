@@ -29,6 +29,12 @@ Od [servera 4.0.0](https://github.com/soso8782/samsung_heat_pump-ai-control/blob
 
 Staršie servery si zachovajú pôvodné entity. Po aktualizácii znovu načítaj integráciu a skontroluj zariadenie. Integrácia používa lokálne HTTP API aplikácie.
 
+## Priradenie snímačov bez YAML
+
+V Home Assistante otvor **Samsung kúrenie → Zariadenia** alebo v aplikácii Kúrenie otvor **Čidlá**. Načítaj zariadenia z Home Assistanta, vyber izbu, typ a konkrétne zariadenie a stlač **Priradiť**. Okenný kontakt sa zapne v monitorovaní. Priradenie hlavice nemení nastavenie nočného útlmu.
+
+Priraďovanie vyžaduje server Kúrenia **4.3.7** alebo novší. Ak sa po výbere teplomera zmení mapovanie histórie, použi **Použiť zmenu teplomerov** na reštart služieb Kúrenia. Zdroj teploty pre samotnú reguláciu referenčnej izby sa nastavuje v profile domu.
+
 ## Samsung kúrenie v bočnom menu
 
 Po inštalácii integrácie a reštarte Home Assistanta sa správcom zobrazí položka **Samsung Heating**. Animovaná schéma ukazuje chod čerpadla a ohrev TÚV. Ťuknutím na izbu alebo meranie otvoríš graf. Posuvníkom vyberieš čas merania. Nočný útlm, režim Preč z domu a ovládanie majú vlastné karty.

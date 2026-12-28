@@ -10,7 +10,7 @@ class SidebarHandlers(unittest.TestCase):
                 / "samsung_heat_pump_ai_control" / "panel.py")
         handlers = {node.name: node for node in ast.parse(path.read_text()).body
                     if isinstance(node, ast.AsyncFunctionDef)}
-        for name in ("ws_panel", "ws_history", "ws_action"):
+        for name in ("ws_panel", "ws_history", "ws_action", "ws_sensor_setup"):
             self.assertEqual([ast.unparse(d) for d in handlers[name].decorator_list[-2:]],
                              ["websocket_api.require_admin", "websocket_api.async_response"])
 
