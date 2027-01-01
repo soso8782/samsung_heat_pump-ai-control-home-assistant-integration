@@ -117,3 +117,7 @@ python -X utf8 -m unittest discover -s tests -v
 
 The tests run without Home Assistant (pure logic, syntax, JSON, translations). The test that checks the paths against the server
 runs if the `KURENIE_APP` variable points to the Samsung Heat Pump AI Control app folder.
+
+## Night minimum temperatures (Kúrenie 4.5.0+)
+
+Night setback settings now include separate minimum temperatures for the bedroom and children’s room. Leave blank to use the daytime minimum. The house setback ends early if the same room stays below its minimum for 15 minutes. Radiator targets stay unchanged.

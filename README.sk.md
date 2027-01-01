@@ -125,3 +125,7 @@ ak premenná `KURENIE_APP` ukazuje na priečinok aplikácie Samsung Heat Pump AI
 ---
 
 English version: [README.md](README.md).
+
+## Nočné minimá (Kúrenie 4.5.0+)
+
+Samostatné nočné minimá pre spálňu a detskú izbu nájdeš v nastaveniach nočného útlmu. Prázdne pole použije denné minimum. Útlm domu sa skončí skôr, ak teplota v tej istej izbe zostane 15 minút pod minimom. Ciele hlavíc sa tým nemenia.

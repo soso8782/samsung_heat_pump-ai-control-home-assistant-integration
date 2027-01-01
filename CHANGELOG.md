@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.13.0
+
+- Edit bedroom and children’s room night minima in the sidebar and integration options with heating server 4.5.0 or later.
+
 ## 2.12.0
 
 - Add a Vacation page with duration, return time, room target and optional hot water boost controls. Home Assistant buttons can start or end the saved plan from CarPlay. Requires heating server 4.4.0.
