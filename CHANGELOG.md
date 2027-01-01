@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.14.0
+
+- Added the Radiator valves tab with per-valve night schedules, room minima and device controls. Requires heating server 4.6.0+ for this tab.
+
 ## 2.13.0
 
 - Edit bedroom and children’s room night minima in the sidebar and integration options with heating server 4.5.0 or later.

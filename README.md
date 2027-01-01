@@ -121,3 +121,9 @@ runs if the `KURENIE_APP` variable points to the Samsung Heat Pump AI Control ap
 ## Night minimum temperatures (Kúrenie 4.5.0+)
 
 Night setback settings now include separate minimum temperatures for the bedroom and children’s room. Leave blank to use the daytime minimum. The house setback ends early if the same room stays below its minimum for 15 minutes. Radiator targets stay unchanged.
+
+## Radiator valves (Kúrenie 4.6.0+, HA 2.14.0+)
+
+In **Radiator valves** in the heating app or Home Assistant sidebar panel, select **Include in schedule**, enter a night target and save each valve. New valves start outside the schedule. Set the shared times and enable automatic control in Night settings. The schedule lowers targets in heating mode only. It leaves switched-off valves off. Morning restoration and removing a valve from the schedule respect manual changes. Room minima below the cards protect comfort even in rooms without valves.
+
+Use **Live controls** for temperature and mode. **Device settings** shows supported options and readings from Home Assistant. Confirm each immediate command separately. Assign missing valves under Sensors or Devices. A device’s own program may override the shared schedule.
