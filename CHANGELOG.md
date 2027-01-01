@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.15.0
+
+- Choose Valves only, Whole house or Combined in the night schedule, integration options and Radiator valves tab. Requires heating server 4.7.0+ for the selector.
+
 ## 2.14.0
 
 - Added the Radiator valves tab with per-valve night schedules, room minima and device controls. Requires heating server 4.6.0+ for this tab.
