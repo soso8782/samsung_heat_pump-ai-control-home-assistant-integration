@@ -145,3 +145,9 @@ Použi režim Riadiť a zapni automatický nočný režim. Po zmene rozsahu poč
 ## Vetranie
 
 So serverom Kúrenia 4.8.2 alebo novším otvor **Samsung kúrenie → Zariadenia → Vetranie**. Ak zatvorené okno stále hlási otvorenie, vyber **Ignorovať do zatvorenia**. Kúrenie, pripomienky aj čas vetrania budú kontakt ignorovať, kým čidlo neohlási zatvorenie alebo nestlačíš **Obnoviť sledovanie**. Pôvodný údaj zostane viditeľný. Obe aplikácie zdieľajú stav. Otvorený panel kontroluje zmeny každých 12 sekúnd, keď nič neupravuješ.
+
+## Hlavica pri vetraní
+
+So serverom Kúrenia 4.9.0+ a integráciou 2.17.0+ otvor **Zariadenia → izba → Hlavica pri vetraní**. Priraď hlavicu a zapnutý kontakt. Sledovanie zapni pre každú izbu samostatne. Pri automatickom riadení v zime sa cieľ hlavice zníži na 5 °C štandardne po 5 sekundách od zachytenia otvorenia. Na rýchle hlásenie použi priame MQTT. Čítanie cez HA, sieť a odozva hlavice môžu pridať oneskorenie.
+
+Zatvorenie posledného okna obnoví aktuálny denný alebo nočný cieľ štandardne bez čakania. Oba časy sú nastaviteľné od 0 do 600 sekúnd. Ignorovanie posledného otvoreného kontaktu preskočí čakanie. Ručná zmena cieľa má prednosť. Cieľ 5 °C nepotvrdzuje mechanické zatvorenie ventilu. Ak chceš používať iba kontakty, vypni vlastnú detekciu okna na hlavici.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.17.0
+
+- Configure per-room radiator setbacks from contact sensors, with independent opening and closing delays. Requires heating server 4.9.0+.
+
 ## 2.16.0
 
 - Devices → Ventilation now shows open and ignored contacts. Ignore a stuck reading until the next closed report or resume monitoring manually. Both apps share the setting. Requires heating server 4.8.2+ for this feature.
