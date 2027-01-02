@@ -133,3 +133,7 @@ Use **Live controls** for temperature and mode. **Device settings** shows suppor
 Choose the automatic night schedule scope in **Radiator valves** or night settings. **Valves only** changes selected radiator targets. **Whole house** adjusts only the house target or heating water offset, depending on heat pump regulation. **Combined** preserves the previous behavior and controls both.
 
 Select Control and enable the automatic night schedule. Switching during the night restores the previous settings for controls leaving the schedule, unless changed manually. With automatic scheduling unchecked, the classic house setback applies. Vacation mode is independent.
+
+## Ventilation
+
+With heating server 4.8.2 or newer, open **Samsung Heating → Devices → Ventilation**. If a closed window still reports open, select **Ignore until closed**. Heating, reminders and ventilation time exclude this contact until it reports closed or you choose **Resume monitoring**. The raw reading remains visible. Both apps use the same setting. The panel checks for updates every 12 seconds while visible and idle.

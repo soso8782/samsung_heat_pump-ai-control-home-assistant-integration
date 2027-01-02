@@ -141,3 +141,7 @@ V časti **Okamžité ovládanie** zmeníš cieľ a režim. **Nastavenia zariade
 Vyber rozsah automatického nočného útlmu v záložke **Hlavice** alebo v nastaveniach nočného režimu. **Iba hlavice** upraví vybrané radiátory. **Celý dom** upraví iba cieľ domu alebo posun vody podľa regulácie tepelného čerpadla. **Kombinovaný** zachová pôvodné správanie a ovláda oboje.
 
 Použi režim Riadiť a zapni automatický nočný režim. Po zmene rozsahu počas noci regulácia obnoví predchádzajúce hodnoty vyradeného okruhu, ak ich používateľ medzitým nezmenil. Pri vypnutom automatickom režime platí klasický útlm domu. Rozsah neovplyvňuje dovolenku.
+
+## Vetranie
+
+So serverom Kúrenia 4.8.2 alebo novším otvor **Samsung kúrenie → Zariadenia → Vetranie**. Ak zatvorené okno stále hlási otvorenie, vyber **Ignorovať do zatvorenia**. Kúrenie, pripomienky aj čas vetrania budú kontakt ignorovať, kým čidlo neohlási zatvorenie alebo nestlačíš **Obnoviť sledovanie**. Pôvodný údaj zostane viditeľný. Obe aplikácie zdieľajú stav. Otvorený panel kontroluje zmeny každých 12 sekúnd, keď nič neupravuješ.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.16.0
+
+- Devices → Ventilation now shows open and ignored contacts. Ignore a stuck reading until the next closed report or resume monitoring manually. Both apps share the setting. Requires heating server 4.8.2+ for this feature.
+
 ## 2.15.0
 
 - Choose Valves only, Whole house or Combined in the night schedule, integration options and Radiator valves tab. Requires heating server 4.7.0+ for the selector.
